@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品设计 · 塔影流光</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo"><h2><i class="fas fa-pagoda"></i>塔影流光</h2></div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">首页</a></li>
+                <li class="nav-item"><a href="history.html" class="nav-link">历史文化</a></li>
+                <li class="nav-item"><a href="design.html" class="nav-link active">产品设计</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="content-page">
+        <div class="container">
+            <div class="page-header">
+                <h1><i class="fas fa-cube"></i> 产品设计</h1>
+                <p>数字化设计 · 三代迭代 · 柔性棘轮 · 复合制造</p>
+            </div>
+            <div class="page-content">
+                <div class="design-highlight" style="display:flex; gap:15px; flex-wrap:wrap; margin-bottom:30px;">
+                    <div style="background:#D7CCC8; padding:20px; border-radius:24px; flex:1;">
+                        <i class="fas fa-ruler-combined"></i>
+                        <h3>1:335 全参数化建模</h3>
+                        <p>SolidWorks方程式驱动，精准还原塔身收分、飞檐。</p>
+                    </div>
+                    <div style="background:#D7CCC8; padding:20px; border-radius:24px; flex:1;">
+                        <i class="fas fa-print"></i>
+                        <h3>FDM 3D打印</h3>
+                        <p>刚性PLA+柔性PLA一体化，层厚0.4mm，下沉图文0.2mm。</p>
+                    </div>
+                </div>
+
+                <h2><i class="fas fa-sync-alt"></i> 三代机构迭代</h2>
+                <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch;">
+                    <div style="flex: 2; min-width: 280px;">
+                        <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:15px; margin:20px 0;">
+                            <div style="background:#f0e7de; border-radius:20px; padding:20px; border-bottom:6px solid #b39273;">
+                                <div class="gen-num">❶ 基础轴</div>
+                                <i class="fas fa-times-circle" style="color:#b55a4a;"></i>
+                                <p>无法定位，角度失控</p>
+                            </div>
+                            <div style="background:#f0e7de; border-radius:20px; padding:20px; border-bottom:6px solid #bd8a4a;">
+                                <div class="gen-num">❷ 齿轮限位</div>
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <p>手感生涩，易磨损</p>
+                            </div>
+                            <div style="background:#e7d7c4; border-radius:20px; padding:20px; border-bottom:6px solid #6f4e34;">
+                                <div class="gen-num">❸ 柔性棘轮 ⭐</div>
+                                <i class="fas fa-check-circle" style="color:#3d7840;"></i>
+                                <p>精准45°定位，手感柔韧</p>
+                            </div>
+                        </div>
+                        <p><strong>终极方案：刚性塔身+柔性PLA棘爪</strong> —— 一体化3D打印，实现精准旋转定位与优异手感，耐久性提升。</p>
+                    </div>
+                    <!-- 迭代过程图片 -->
+                    <div style="flex: 1; min-width: 200px; background: #eaded0; border-radius: 24px; padding: 20px; display: flex; flex-direction: column; justify-content: center;">
+                        <img src="iteration-process.png" alt="三代迭代对比" style="width:100%; border-radius:16px;">
+                        
+                    </div>
+                </div>
+                
+                <!-- 棘轮机构图片 -->
+                <div style="background:#D7CCC8; border-radius:30px; padding:20px; margin:30px 0; text-align:center;">
+                    <img src="ratchet-mechanism.jpg" alt="柔性棘轮" style="max-width:100%; border-radius:20px;">
+                    
+                </div>
+
+                <h2><i class="fas fa-paint-brush"></i> 双叙牌 · 文化装置</h2>
+                <p>Mastercam编程，数控雕刻双面立牌：A面凝练塔史，B面诠释“昭华/敛蕴”时间哲学。与旋转日历共同构建动静相宜的叙事体系。</p>
+                <div style="background:#e5d5c4; border-radius:30px; padding:20px; margin:20px 0;">
+                    <i class="fas fa-tools"></i> 数控精雕 · 亚克力双面雕刻 · 白色丙烯填色
+                </div>
+                
+                <!-- 双叙牌图片 -->
+                <div style="background:#D7CCC8; border-radius:20px; padding:20px; text-align:center;">
+                    <img src="shuangxu-sign.jpg" alt="双叙牌" style="max-width:100%; border-radius:20px;">
+                    
+                </div>
+
+                <h2><i class="fas fa-clipboard-list"></i> 工艺参数与成果</h2>
+                <ul>
+                    <li>总高250mm，基座直径65.67mm，逐层收分</li>
+                    <li>8齿精密棘轮，渐开线齿形</li>
+                    <li>已获河北省工程训练竞赛二等奖，完成500+问卷调研</li>
+                </ul>
+                <p>项目形成从数字化设计到复合制造的全链路能力，为河北文创提供可复制方案。</p>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
